@@ -22,7 +22,7 @@ Standardsatser per kostnadstype vedlikeholdes på **Forutsetninger**. En individ
 
 ## Diagrammer og planhorisont
 
-Dashboardets budsjettkurve bygger på den aktivitetsbaserte grunnplanen på **Forutsetninger**. Prognosekurven bygger på **Kostnadsplan**. Diagrammene viser kun registrerte aktiviteter og måneder til prosjektslutt. Kostnadsplanen støtter opptil 24 måneder fra prosjektstart.
+Dashboardets budsjettkurve bygger på den aktivitetsbaserte grunnplanen på **Forutsetninger**. Prognosekurven viser faktiske kostnader til og med rapporteringsdato pluss planlagte kostnader etter rapporteringsmåneden fra **Kostnadsplan**. Ved prosjektslutt skal den derfor stemme med EAC. Diagrammene viser kun registrerte aktiviteter og måneder til prosjektslutt. Kostnadsplanen støtter opptil 24 måneder fra prosjektstart.
 
 ## Eksempeldata
 
